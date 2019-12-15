@@ -19,4 +19,7 @@ zwierzę każdego dnia się przemieszcza
 lew zjada inne zwierzę, jeżeli oba zwierzęta są na jednym polu
 
 
-to mówi Iwan: bla bla
+Stan początkowy:
+Jako argumenty: liczba drzew, liczba poszczególnych zwierząt
+
+Po każdym dniu podejrzeć stan sawanny, albo wypisywać akcje, które się dzieją (np lew zeżarł żyrafę)
