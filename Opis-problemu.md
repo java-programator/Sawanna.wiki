@@ -19,3 +19,4 @@ zwierzę każdego dnia się przemieszcza
 lew zjada inne zwierzę, jeżeli oba zwierzęta są na jednym polu
 
 
+to mówi Iwan: bla bla
